@@ -35,3 +35,6 @@ Vault possède **3 composants primaires :**
 - **Le CLI** : qui est un wrapper / enveloppe interrogeant l'API HTTP de Vault, utile pour l'installation ou l'administration
 
 - Le **serveur Vault** : le serveur Vault est le processus qui répond aux demandes clientes, pour de l'installation, de la configuration, ou pour accéder à des secrets. Le serveur Vault **est démarré par le CLI.**
+
+- **L'API** de Vault : qui est l'API HTTP, celle-ci peut être **intégré** aux applications **qui nécessitent de passer par Vault**.
+**Remarque :** certaines fonctionnalités du CLI ne sont pas forcément disponibles dans l'API.
